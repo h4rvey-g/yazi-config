@@ -1,0 +1,17 @@
+[opener]
+edit = [
+	{ run = "/home/guozhonghao/.pixi/bin/nvim \"$@\"", block = true, for = "unix" },
+]
+[preview]
+# Change them to your desired values
+max_width  = 1000
+max_height = 1000
+# [plugin]
+# prepend_previewers = [
+# 	# HEIC previewer
+# 	{ mime = "*.pdf", run = "pdf" },
+# ]
+[mgr]
+linemode = "size_and_mtime"
+[tasks]
+image_bound = [ 0,0 ]
